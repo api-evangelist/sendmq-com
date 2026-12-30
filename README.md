@@ -1,4 +1,4 @@
-# SendMQ Documentation
+# SendMQ
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,152 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SendMQ Documentation is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://sendmq.com/
+SendMQ provides an HTTP‑based job queue, webhook delivery, and cron scheduling API that lets developers offload background work from request‑time processing. It offers signed webhooks, retry handling, delivery history, and a simple REST interface for creating, managing, and inspecting jobs, making it suitable for building reliable asynchronous workflows.
+
+**Areas:** Job Queue · Webhooks · Cron · API · Background Jobs
+
+## SendMQ on APIs.io
+
+Everything profiled for SendMQ is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sendmq-com/](https://apis.io/providers/sendmq-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (13)
+
+- [SendMQ Accounts & workspaces API](https://apis.io/apis/sendmq-com/sendmq-com-accounts-workspaces-api/) — The Accounts & workspaces API from SendMQ, for accounts & workspaces.
+- [SendMQ AI Jobs & Batch API](https://apis.io/apis/sendmq-com/sendmq-com-ai-jobs-batch-api/) — The AI Jobs & Batch API from SendMQ, for ai jobs & batch.
+- [SendMQ API keys API](https://apis.io/apis/sendmq-com/sendmq-com-api-keys-api/) — The API keys API from SendMQ, for api keys.
+- [SendMQ Durable Workflows API](https://apis.io/apis/sendmq-com/sendmq-com-durable-workflows-api/) — The Durable Workflows API from SendMQ, for durable workflows.
+- [SendMQ Jobs API](https://apis.io/apis/sendmq-com/sendmq-com-jobs-api/) — The Jobs API from SendMQ, for jobs.
+- [SendMQ Operator endpoints API](https://apis.io/apis/sendmq-com/sendmq-com-operator-endpoints-api/) — The Operator endpoints API from SendMQ, for operator endpoints.
+- [SendMQ Queues API](https://apis.io/apis/sendmq-com/sendmq-com-queues-api/) — The Queues API from SendMQ, for queues.
+- [SendMQ Response previews API](https://apis.io/apis/sendmq-com/sendmq-com-response-previews-api/) — The Response previews API from SendMQ, for response previews.
+- [SendMQ Schedules API](https://apis.io/apis/sendmq-com/sendmq-com-schedules-api/) — The Schedules API from SendMQ, for schedules.
+- [SendMQ Team & audit logs API](https://apis.io/apis/sendmq-com/sendmq-com-team-audit-logs-api/) — The Team & audit logs API from SendMQ, for team & audit logs.
+- [SendMQ Usage & billing API](https://apis.io/apis/sendmq-com/sendmq-com-usage-billing-api/) — The Usage & billing API from SendMQ, for usage & billing.
+- [SendMQ Webhooks API](https://apis.io/apis/sendmq-com/sendmq-com-webhooks-api/) — The Webhooks API from SendMQ, for webhooks.
+- [SendMQ Workspace secrets API](https://apis.io/apis/sendmq-com/sendmq-com-workspace-secrets-api/) — The Workspace secrets API from SendMQ, for workspace secrets.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Sendmq Com Webhooks](https://apis.io/asyncapis/sendmq-com/sendmq-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SendMQ Agentic Access](https://apis.io/agentic-access/sendmq-com/sendmq-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AIDeliveryTrace](https://apis.io/schemas/sendmq-com/sendmq-com-aidelivery-trace/)
+- [BillingSummary](https://apis.io/schemas/sendmq-com/sendmq-com-billing-summary/)
+- [CreateJobRequest](https://apis.io/schemas/sendmq-com/sendmq-com-create-job-request/)
+- [CreateScheduleRequest](https://apis.io/schemas/sendmq-com/sendmq-com-create-schedule-request/)
+- [Job](https://apis.io/schemas/sendmq-com/sendmq-com-job/)
+- [PromotionCampaignConfig](https://apis.io/schemas/sendmq-com/sendmq-com-promotion-campaign-config/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sendmq Com Context](https://apis.io/jsonld/sendmq-com/sendmq-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SendMQ API Rules](https://apis.io/rules/sendmq-com/sendmq-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SendMQ Authentication](https://apis.io/security/sendmq-com/sendmq-com-authentication/)
+- [SendMQ Domain Security](https://apis.io/security/sendmq-com/sendmq-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SendMQ Plans Pricing](https://apis.io/plans/sendmq-com/sendmq-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://sendmq.com/)
+- [Getting started](https://sendmq.com/docs/mcp)
+- [API reference](https://sendmq.com/docs)
+- [Pricing](https://sendmq.com/pricing)
+- [Blog](https://sendmq.com/blog)
+- [Security](https://sendmq.com/security)
+- [Terms of service](https://sendmq.com/terms-of-service)
+- [Privacy policy](https://sendmq.com/privacy-policy)
+- [GitHub](https://github.com/lelianto)
+
+## API Evangelist rating
+
+**Kin Score 57.3** — strong · rubric 0.30.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 63.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 47.6 |
+| Access clarity | 48.5 |
+
+**Agent readiness 47.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sendmq-com/](https://apis.io/providers/sendmq-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SendMQ: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sendmq-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
